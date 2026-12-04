@@ -2,70 +2,58 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#111110">
-<meta name="description" content="Marsik3773 — Lumori, приложение «Рядом» и визуальные работы.">
-<title>Marsik3773 — проекты и визуальные работы</title>
-<link rel="icon" type="image/svg+xml" href="./icon.svg">
-<link rel="stylesheet" href="./site.css">
-<script src="./site.js" defer></script>
+<meta name="theme-color" content="#070707"><meta name="description" content="Личная страница Marsik3773. Minecraft-сервер Lumori и приложение «Рядом».">
+<title>Marsik3773 — личная страница</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./blackroom.css">
+<script src="./motion.js" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">К содержанию</a>
-<header class="top">
-  <div class="wrap top-inner">
-    <a class="brand" href="#top" aria-label="Marsik3773, в начало"><img src="./assets/wordmark.webp" width="104" height="27" alt="Marsik3773"></a>
-    <nav aria-label="Основная навигация"><a href="#projects">Проекты</a><a href="#gallery">Галерея</a></nav>
-    <a class="top-github" href="https://github.com/Marsik3773"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.11.67-3.77-1.32-3.77-1.32-.5-1.29-1.25-1.63-1.25-1.63-1.02-.7.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.14a10.7 10.7 0 0 1 5.61 0c2.14-1.44 3.08-1.14 3.08-1.14.61 1.54.23 2.68.11 2.96.71.78 1.15 1.78 1.15 3 0 4.3-2.61 5.25-5.1 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg><span>GitHub</span></a>
-  </div>
+<header class="header">
+ <div class="shell header-inner">
+  <a class="brand" href="#top" aria-label="Marsik3773, начало страницы"><span aria-hidden="true"></span>Marsik3773</a>
+  <nav aria-label="Основная навигация"><a href="#work">Проекты</a><a href="#about">Обо мне</a></nav>
+  <a class="source" href="https://github.com/Marsik3773">GitHub</a>
+ </div>
 </header>
 <main id="main">
-<section class="hero wrap" aria-labelledby="name">
-  <div class="hero-layout">
-    <div class="hero-copy">
-      <p class="kicker"><i></i> Minecraft / разработка</p>
-      <h1 id="name">Marsik<span>3773</span></h1>
-      <p class="lead">Вместе с Dami_Aria развиваю Lumori, сервер ванильного выживания в Minecraft. Ещё делаю «Рядом», приложение с общими будильниками и заметками.</p>
-      <a class="button button-primary" href="#projects">Мои проекты</a>
-    </div>
-    <figure class="hero-art">
-      <img src="./assets/monogram.webp" width="910" height="1036" fetchpriority="high" alt="Объёмная оранжевая монограмма M с отражением">
-      <figcaption><span>ФИРМЕННЫЙ ЗНАК</span><span>3773</span></figcaption>
-    </figure>
+ <section class="hero" aria-labelledby="name">
+  <div class="hero-scene" aria-hidden="true"><div class="scene-depth"></div><img class="scene-reflection" src="./assets/wordmark-straight.webp" alt="" width="1030" height="644"><img class="scene-mark" src="./assets/monogram.webp" alt="" width="910" height="1036" fetchpriority="high"></div>
+  <div class="shell hero-layout">
+   <div class="hero-content">
+    <p class="eyebrow"><span></span> ЛИЧНАЯ СТРАНИЦА</p>
+    <h1 id="name"><img src="./assets/hero-wordmark.webp" alt="Marsik3773" width="820" height="205" fetchpriority="high"></h1>
+    <p class="lead">Minecraft и разработка.<br>Сооснователь Lumori и автор «Рядом».</p>
+    <a class="action" href="#work">Смотреть проекты <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10m-4-4 4 4 4-4"/></svg></a>
+   </div>
   </div>
-  <div class="hero-foot"><span>Личная страница</span><a href="#projects">Ниже — проекты <span aria-hidden="true">↓</span></a></div>
-</section>
-<section class="section wrap" id="projects" aria-labelledby="project-title">
-  <div class="section-top" data-reveal><h2 id="project-title">Проекты<span>.</span></h2><p>Игровое сообщество и приложение для близких.</p></div>
-  <div class="projects">
-    <article class="project" data-reveal>
-      <div class="project-art blocks" aria-hidden="true">
-        <svg viewBox="0 0 400 180" fill="none"><defs><linearGradient id="surface" x1="120" y1="0" x2="300" y2="190" gradientUnits="userSpaceOnUse"><stop stop-color="#f8a35a"/><stop offset="1" stop-color="#8f4115"/></linearGradient></defs><path d="M29 147 200 47l172 100M20 125 200 20l180 105M39 163l160-93 161 93M75 162l125-73 126 73" stroke="#413228"/><path d="m126 76 74-43 74 43-74 44z" fill="url(#surface)" stroke="#ffac70"/><path d="m126 76 74 44v46l-74-43z" fill="#613219" stroke="#c96d34"/><path d="m200 120 74-44v47l-74 43z" fill="#2a1c16" stroke="#a45b33"/><path d="m163 54 74 44m-74 0 74-44m-111 46 74 43 74-43m-111-2v47m74-47v47" stroke="#f49b5c" stroke-opacity=".35"/></svg>
-        <span>LUMORI</span>
-      </div>
-      <div class="project-copy"><p class="label">Minecraft-сервер</p><h3>Lumori</h3><p>Ванильное выживание, города и мини-игры. На сайте — правила сервера и подключение с Java или Bedrock.</p><a class="project-link" href="https://lumori.su/">Сайт Lumori</a></div>
-    </article>
-    <article class="project" data-reveal>
-      <div class="project-art signal" aria-hidden="true"><svg viewBox="0 0 400 180" fill="none"><circle cx="200" cy="90" r="63" stroke="#3b342d"/><circle cx="200" cy="90" r="79" stroke="#2d2824" stroke-dasharray="2 6"/><path d="M21 90h115l15-12 17 26 17-44 16 62 18-51 16 34 15-15h129" stroke="#f48b43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="200" cy="90" r="5" fill="#ffa463"/><path d="M200 6v14m0 140v14M114 90h16m140 0h16" stroke="#544237"/></svg><span>РЯДОМ</span></div>
-      <div class="project-copy"><p class="label">Android-приложение</p><h3>Рядом</h3><p>Общие будильники и заметки для близких. Кнопка «Разбудить» отправляет сигнал выбранному участнику.</p><a class="project-link" href="https://github.com/Marsik3773/ryadom">Репозиторий «Рядом»</a></div>
-    </article>
+  <div class="shell hero-edge" aria-hidden="true"><span>MINECRAFT / РАЗРАБОТКА</span><span class="edge-line"></span><span>3773</span></div>
+ </section>
+ <section class="shell work" id="work" aria-labelledby="work-title">
+  <div class="work-head" data-reveal><h2 id="work-title">Проекты</h2><p>Игровое сообщество<br>и приложение для близких.</p></div>
+  <div class="work-list">
+   <article class="project" data-reveal>
+    <div class="project-sign cube" aria-hidden="true"><svg viewBox="0 0 56 56"><path d="m28 6 19 11v22L28 50 9 39V17L28 6Zm0 51V28m19-11L28 28 9 17m19-1 10 6"/></svg></div>
+    <div class="project-main"><p class="eyebrow">MINECRAFT-СЕРВЕР</p><h3>Lumori</h3></div>
+    <p class="project-description">Ванильное выживание, города и мини-игры. Развиваю сервер вместе с Dami_Aria.</p>
+    <a class="project-link" href="https://lumori.su/">Сайт Lumori</a>
+   </article>
+   <article class="project" data-reveal>
+    <div class="project-sign wave" aria-hidden="true"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="20"/><path d="M4 28h13l4-6 5 13 5-15 5 8h16"/></svg></div>
+    <div class="project-main"><p class="eyebrow">ANDROID-ПРИЛОЖЕНИЕ</p><h3>Рядом</h3></div>
+    <p class="project-description">Общие будильники и заметки. Можно отправить близкому сигнал «Разбудить».</p>
+    <a class="project-link" href="https://github.com/Marsik3773/ryadom">Репозиторий</a>
+   </article>
   </div>
-</section>
-<section class="section gallery-section wrap" id="gallery" aria-labelledby="gallery-title">
-  <div class="section-top" data-reveal><h2 id="gallery-title">Галерея<span>.</span></h2><p>Фирменная графика и 3D-рендеры.</p></div>
-  <div class="carousel" data-carousel role="region" aria-label="Визуальные работы" aria-roledescription="карусель" tabindex="0" data-reveal>
-    <div class="stage">
-      <figure class="slide active" data-caption="Объёмный логотип" role="group" aria-label="1 из 4"><img src="./assets/wordmark-angle.webp" width="1030" height="644" loading="lazy" alt="Объёмная надпись Marsik3773 под углом, с отражением"></figure>
-      <figure class="slide" data-caption="Прямой ракурс" role="group" aria-label="2 из 4" aria-hidden="true"><img src="./assets/wordmark-straight.webp" width="1030" height="644" loading="lazy" alt="Надпись Marsik3773 в прямом ракурсе с оранжевым и белым отражением"></figure>
-      <figure class="slide portrait" data-caption="Монограмма M" role="group" aria-label="3 из 4" aria-hidden="true"><img src="./assets/monogram.webp" width="910" height="1036" loading="lazy" alt="Оранжевая монограмма M"></figure>
-      <figure class="slide portrait" data-caption="Персонаж-скелет" role="group" aria-label="4 из 4" aria-hidden="true"><img src="./assets/skeleton.webp" width="753" height="1030" loading="lazy" alt="Светлая трёхмерная фигурка скелета"></figure>
-    </div>
-    <div class="gallery-bar">
-      <div class="gallery-caption"><span data-count aria-hidden="true">01 / 04</span><span data-caption-out aria-live="polite" aria-atomic="true">Объёмный логотип</span></div>
-      <div class="dots" aria-label="Выбрать изображение"><button type="button" class="dot" data-go="0" aria-label="Объёмный логотип" aria-current="true"></button><button type="button" class="dot" data-go="1" aria-label="Прямой ракурс"></button><button type="button" class="dot" data-go="2" aria-label="Монограмма M"></button><button type="button" class="dot" data-go="3" aria-label="Персонаж-скелет"></button></div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Предыдущий кадр"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Следующий кадр"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button></div>
-    </div>
+ </section>
+ <section class="about" id="about" aria-labelledby="about-title">
+  <div class="about-scene" aria-hidden="true"><img src="./assets/wordmark-angle.webp" width="1030" height="644" loading="lazy" alt=""><img src="./assets/skeleton.webp" width="753" height="1030" loading="lazy" alt=""></div>
+  <div class="shell about-inner" data-reveal>
+   <div><p class="eyebrow"><span></span> ЛИЧНАЯ СТРАНИЦА</p><h2 id="about-title">Обо мне</h2></div>
+   <div><p>Занимаюсь Minecraft-проектами и разработкой приложений. Lumori делаю вместе с Dami_Aria, а код «Рядом» публикую на GitHub.</p><a class="project-link" href="https://github.com/Marsik3773">Мой GitHub</a></div>
   </div>
-</section>
+ </section>
 </main>
-<footer class="wrap footer"><a class="foot-brand" href="#top">Marsik<span>3773</span></a><a href="https://github.com/Marsik3773">Профиль на GitHub</a></footer>
+<footer class="shell footer"><a href="#top">Marsik3773</a><a class="up" href="#top">Наверх <span aria-hidden="true">↑</span></a></footer>
 </body></html>
