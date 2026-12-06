@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://marsik3773.ru/sitemap.xml
