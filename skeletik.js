@@ -1,7 +1,7 @@
 (() => {
   const view = document.querySelector('#skeletik');
   if (!view) return;
-  const figure = view.closest('.about-figure');
+  const figure = view.closest('.hero-figure');
   const poster = figure.querySelector('.figure-poster');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let seen = false;
