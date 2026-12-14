@@ -6,7 +6,7 @@
 <title>Marsik3773 — личная страница</title>
 <link rel="canonical" href="https://marsik3773.ru/">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./blackroom.css?v=hero-3d">
+<link rel="stylesheet" href="./blackroom.css?v=signature">
 <script src="./motion.js" defer></script>
 <script src="./skeletik.js?v=hero-3d" defer></script>
 <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.4.0/dist/model-viewer.min.js" integrity="sha384-wjsPzEO+lXOf7d9csIDfAQpPt2OKuUU3m0K9qsdKIuzX4N8czSF6hdh23eAbZa3p" crossorigin="anonymous"></script>
@@ -36,7 +36,7 @@
       camera-controls touch-action="pan-y" disable-zoom disable-pan interaction-prompt="none"
       camera-orbit="24deg 83deg 5.24m" camera-target="0m 1.22m 0m" field-of-view="36deg" min-field-of-view="36deg" max-field-of-view="36deg"
       min-camera-orbit="auto 62deg 5.24m" max-camera-orbit="auto 108deg 5.24m"
-      environment-image="./assets/skeletik-studio.hdr" exposure="1.13" shadow-intensity="0"
+      environment-image="./assets/skeletik-white-key.hdr" exposure="1.22" shadow-intensity="0"
       auto-rotate-delay="0" rotation-per-second="11deg"></model-viewer>
    </div>
   </div>
@@ -61,16 +61,17 @@
  </section>
  <section class="about" id="about" aria-labelledby="about-title">
   <div class="about-scene" aria-hidden="true"><img src="./assets/wordmark-angle.webp" width="1030" height="644" loading="lazy" alt=""></div>
-  <div class="shell about-inner about-with-mark">
-   <div class="about-copy" data-reveal>
+  <div class="shell about-inner">
+   <div data-reveal>
     <p class="eyebrow"><span></span> ЛИЧНАЯ СТРАНИЦА</p>
     <h2 id="about-title">Обо мне</h2>
+   </div>
+   <div data-reveal>
     <p>Занимаюсь Minecraft-проектами и разработкой приложений. Lumori делаю вместе с Dami_Aria, а код «Рядом» публикую на GitHub.</p>
     <a class="project-link" href="https://github.com/Marsik3773">Мой GitHub</a>
    </div>
-   <div class="about-mark" aria-hidden="true"><img src="./assets/monogram.webp" width="910" height="1036" loading="lazy" alt=""></div>
   </div>
  </section>
 </main>
-<footer class="shell footer"><a href="#top">Marsik3773</a><a class="up" href="#top">Наверх <span aria-hidden="true">↑</span></a></footer>
+<footer class="shell footer" id="signature"><a href="#top">Marsik3773</a><div class="footer-mark" aria-hidden="true"><img src="./assets/monogram.webp" width="910" height="1036" loading="lazy" alt=""></div><a class="up" href="#top">Наверх <span aria-hidden="true">↑</span></a></footer>
 </body></html>
