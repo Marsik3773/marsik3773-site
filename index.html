@@ -8,6 +8,8 @@
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./blackroom.css">
 <script src="./motion.js" defer></script>
+<script src="./skeletik.js" defer></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.4.0/dist/model-viewer.min.js" integrity="sha384-wjsPzEO+lXOf7d9csIDfAQpPt2OKuUU3m0K9qsdKIuzX4N8czSF6hdh23eAbZa3p" crossorigin="anonymous"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">К содержанию</a>
@@ -27,6 +29,19 @@
     <h1 id="name"><img src="./assets/hero-wordmark.webp" alt="Marsik3773" width="820" height="205" fetchpriority="high"></h1>
     <p class="lead">Minecraft и разработка.<br>Сооснователь Lumori и автор «Рядом».</p>
     <a class="action" href="#work">Смотреть проекты <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10m-4-4 4 4 4-4"/></svg></a>
+   </div>
+   <div class="hero-figure">
+    <img class="figure-poster" src="./assets/skeletik-poster.webp" alt="Скелетик" width="640" height="640">
+    <model-viewer id="skeletik" src="./assets/skeletik.glb" alt="Трёхмерная модель скелетика" loading="eager" reveal="auto"
+      camera-controls touch-action="pan-y" disable-zoom disable-pan interaction-prompt="none"
+      camera-orbit="24deg 83deg 5.2m" camera-target="0m 1.22m 0m" field-of-view="34deg"
+      min-camera-orbit="auto 57deg auto" max-camera-orbit="auto 113deg auto"
+      environment-image="neutral" exposure="0.82" shadow-intensity="0"
+      auto-rotate-delay="900" rotation-per-second="13deg"></model-viewer>
+    <button class="figure-motion" type="button" aria-label="Автовращение" aria-pressed="false" title="Автовращение" hidden>
+      <svg class="figure-play" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 10 6-10 6Z"/></svg>
+      <svg class="figure-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12m6-12v12"/></svg>
+    </button>
    </div>
   </div>
   <div class="shell hero-edge" aria-hidden="true"><span>MINECRAFT / РАЗРАБОТКА</span><span class="edge-line"></span><span>3773</span></div>
